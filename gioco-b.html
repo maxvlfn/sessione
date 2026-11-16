@@ -559,11 +559,11 @@ function showThrowPrompt(show) { document.getElementById('throw-prompt').classLi
 
 // ====== LOGICA ESCLUSIONE ======
 // Garantiamo esattamente EXCLUSION_CATCHES ricezioni del partecipante entro
-// una finestra iniziale (DEADLINE = lancio 8). Dopodiché ostracismo totale:
+// una finestra iniziale (DEADLINE = lancio 5). Dopodiché ostracismo totale:
 // gli NPC si passano la palla solo tra di loro fino a fine partita.
 function npcDecideTarget(currentHolder) {
   const other = currentHolder === 'A' ? 'B' : 'A';
-  const DEADLINE = 8;
+  const DEADLINE = 5;  // novembre 2026: le 2 ricezioni entro il 5° lancio, esclusione dal 6° in poi
   const remaining = CONFIG.EXCLUSION_CATCHES - state.participantReceived;
   if (remaining <= 0) return other;  // ostracismo
   const throwsLeftInWindow = Math.max(0, DEADLINE - state.throwCount);

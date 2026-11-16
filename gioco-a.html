@@ -560,6 +560,9 @@ function showThrowPrompt(show) { document.getElementById('throw-prompt').classLi
 // ====== LOGICA INCLUSIONE: 50/50 al partecipante o all'altro NPC ======
 function npcDecideTarget(currentHolder) {
   const other = currentHolder === 'A' ? 'B' : 'A';
+  // Novembre 2026 (relatore): dal 21° lancio in poi il partecipante
+  // non riceve piu la palla (esclusione tardiva nella condizione di controllo).
+  if (state.throwCount >= 20) return other;
   return Math.random() < 0.5 ? 'P' : other;
 }
 
