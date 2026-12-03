@@ -22,7 +22,15 @@
     "andrea_p":    { sesso: "m", maglia: 0x6c757d, pantaloni: 0x22223b, capelli: 0x1c1c1c },
     "chiara.98":   { sesso: "f", maglia: 0x9d4edd, pantaloni: 0x2b2d42, capelli: 0xa67c45 },
     "sara.97":     { sesso: "f", maglia: 0x48cae4, pantaloni: 0x1d3557, capelli: 0x7b3f1e },
-    "luca_m":      { sesso: "m", maglia: 0xbc4749, pantaloni: 0x2f3e46, capelli: 0x4e342e }
+    "luca_m":      { sesso: "m", maglia: 0xbc4749, pantaloni: 0x2f3e46, capelli: 0x4e342e },
+    "teo":         { sesso: "m", maglia: 0xe63946, pantaloni: 0x1d3557, capelli: 0x3e2723 },
+    "marti":       { sesso: "f", maglia: 0xf4a261, pantaloni: 0x264653, capelli: 0x5d4037 },
+    "giuly":       { sesso: "f", maglia: 0x2a9d8f, pantaloni: 0x3d405b, capelli: 0x2b1d16 },
+    "gabbo":       { sesso: "m", maglia: 0xe9c46a, pantaloni: 0x4a4e69, capelli: 0x6d4c41 },
+    "comparee":    { sesso: "m", maglia: 0x6c757d, pantaloni: 0x22223b, capelli: 0x1c1c1c },
+    "sofi":        { sesso: "f", maglia: 0x9d4edd, pantaloni: 0x2b2d42, capelli: 0xa67c45 },
+    "ele":         { sesso: "f", maglia: 0x48cae4, pantaloni: 0x1d3557, capelli: 0x7b3f1e },
+    "ciccio":      { sesso: "m", maglia: 0xbc4749, pantaloni: 0x2f3e46, capelli: 0x4e342e }
   };
 
   function aspetto(nick) {
